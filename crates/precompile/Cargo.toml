@@ -1,0 +1,21 @@
+[package]
+name = "alphanet-precompile"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+p256 = { version = "0.13.2", features = ["ecdsa"] }
+reth.workspace = true
+revm-primitives.workspace = true
+
+[dev-dependencies]
+rstest.workspace = true
+
+[lints]
+workspace = true

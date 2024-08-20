@@ -18,6 +18,7 @@
     "bedrockBlock": 0,
     "regolithTime": 0,
     "ecotoneTime": 0,
+    "pragueTime": 0,
     "terminalTotalDifficulty": 0,
     "terminalTotalDifficultyPassed": true,
     "optimism": {
